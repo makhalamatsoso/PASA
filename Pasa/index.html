@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PASA Productions - Eco-Friendly Pencils in Lesotho</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="pasa_production.css">
+<style>
+  .hero {
+    position: relative;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('Images/WhatsApp Image 2026-05-08 at 13.20.45.jpeg');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.34) saturate(1.1);
+    z-index: 0;
+  }
+
+  .hero::before { display: none; }
+  .hero > *:not(.hero-bg) { position: relative; z-index: 1; }
+
+  .about > div:first-child {
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .about > div:first-child .about-number { display: none; }
+
+  .about-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+    filter: saturate(0.95);
+  }
+
+  .reel-item {
+    position: relative;
+    font-size: 0 !important;
+  }
+
+  .reel-item span { display: none; }
+
+  .reel-item img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+
+  .reel-item::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.72), rgba(0,0,0,0.08));
+    z-index: 1;
+  }
+
+  .reel-item:hover img { transform: scale(1.05); }
+
+  .reel-label {
+    position: relative;
+    z-index: 2;
+    align-self: flex-end;
+    padding: 0 22px 22px;
+    width: 100%;
+  }
+
+  .service-thumb {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 20px;
+    filter: brightness(0.88) saturate(0.95);
+    transition: filter 0.3s;
+  }
+
+  .service-card:hover .service-thumb {
+    filter: brightness(1) saturate(1.1);
+  }
+
+  .service-icon { display: none; }
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#home" class="nav-logo">PASA<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#reel">Products</a></li>
+    <li><a href="#services">Orders</a></li>
+    <li><a href="#essay">Impact</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-left">
+    <span class="hero-tag">Recycled Paper | Wood-Free | Made in Lesotho</span>
+    <h1>PASA<br><span class="accent">PEN</span><br>CILS</h1>
+    <p class="hero-slogan">Basotho-made pencils produced from recycled waste paper for cleaner communities and stronger local manufacturing.</p>
+    <a href="#services" class="btn-red">Place an Order</a>
+    <a href="#reel" class="btn-yellow">View Products</a>
+  </div>
+  <div class="hero-right"></div>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <img class="about-photo" src="Images/1.jpeg" alt="PASA recycled paper pencils">
+  </div>
+  <div>
+    <p class="about-label">Who We Are</p>
+    <h2>A Basotho-Owned Pencil Manufacturer Turning Waste Paper Into Useful Stationery</h2>
+    <p>PASA Productions is a Basotho-owned manufacturing company based in Maseru that produces pencils using recycled waste paper instead of wood. The company was founded in 2018 by two National University of Lesotho graduates, Tefo Koloko and Libuseng Visser.</p>
+    <p>The idea began while the founders were still students and wanted to build a business that could reduce environmental pollution while promoting local manufacturing in Lesotho. Because Lesotho has limited forest resources, PASA Productions chose recycled paper as a practical, environmentally friendly material for pencil production.</p>
+    <p>After research, experimentation, and support from entrepreneurship competitions organized by organizations such as BEDCO and Standard Lesotho Bank, PASA Productions established its production site at BEDCO Sebaboleng in Maseru and began producing graphite and coloured pencils locally.</p>
+    <a href="#services" class="btn-red" style="margin-top:10px;">Request Supply</a>
+  </div>
+</section>
+
+<section class="reel" id="reel">
+  <h2>OUR PRODUCTS</h2>
+  <p class="reel-sub">Eco-friendly stationery manufactured in Maseru</p>
+  <div class="reel-grid">
+    <div class="reel-item">
+      <img src="Images/1.jpeg" alt="Recycled paper graphite pencils">
+      <div class="reel-label">Graphite Pencils</div>
+    </div>
+    <div class="reel-item">
+      <img src="Images/WhatsApp Image 2026-05-08 at 13.20.44.jpeg" alt="PASA Lesotho HB pencil">
+      <div class="reel-label">HB Pencils</div>
+    </div>
+    <div class="reel-item">
+      <img src="Images/WhatsApp Image 2026-05-08 at 13.20.45.jpeg" alt="Packaged Pasa Pencils">
+      <div class="reel-label">Packaged Sets</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="services-header">
+    <h2>ORDER <span>PENCILS</span></h2>
+    <p>Supply options for schools, offices, retailers, and organizations</p>
+  </div>
+  <div class="service-cards">
+
+    <div class="service-card">
+      <img class="service-thumb" src="Images/1.jpeg" alt="Graphite pencils made from recycled waste paper">
+      <h3>Graphite Pencil Supply</h3>
+      <p>Wood-free graphite pencils manufactured from recycled waste paper for classroom, office, and everyday writing needs.</p>
+      <div class="service-price">M 3.00 each</div>
+      <button class="book-btn" onclick="addToCart('Graphite Pencil Supply', 3)">Add to Cart</button>
+      <button class="book-btn" onclick="openBooking('Graphite Pencil Supply')">Request Quote</button>
+    </div>
+
+    <div class="service-card">
+      <img class="service-thumb" src="Images/WhatsApp Image 2026-05-08 at 13.20.44.jpeg" alt="PASA Lesotho branded HB pencil">
+      <h3>Branded HB Pencils</h3>
+      <p>Locally made HB pencils suitable for schools, corporate stationery, community projects, and promotional packs.</p>
+      <div class="service-price">M 4.50 each</div>
+      <button class="book-btn" onclick="addToCart('Branded HB Pencils', 4.5)">Add to Cart</button>
+      <button class="book-btn" onclick="openBooking('Branded HB Pencils')">Request Quote</button>
+    </div>
+
+    <div class="service-card">
+      <img class="service-thumb" src="Images/WhatsApp Image 2026-05-08 at 13.20.45.jpeg" alt="PASA packaged pencil sets">
+      <h3>Packaged Pencil Sets</h3>
+      <p>Retail-ready pencil packs made from recycled waste paper, designed to support eco-friendly learning and writing.</p>
+      <div class="service-price">M 25.00 per pack</div>
+      <button class="book-btn" onclick="addToCart('Packaged Pencil Sets', 25)">Add to Cart</button>
+      <button class="book-btn" onclick="openBooking('Packaged Pencil Sets')">Request Quote</button>
+    </div>
+
+  </div>
+</section>
+
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeBooking()">x</button>
+    <h3>Request Pencil Supply</h3>
+    <p style="color:#888; margin-bottom:24px; font-size:0.9rem;">Selected: <strong id="selectedService" style="color:var(--yellow)">-</strong></p>
+    <input type="text" placeholder="Your Full Name" id="bookName">
+    <input type="email" placeholder="Email Address" id="bookEmail">
+    <input type="tel" placeholder="Phone Number" id="bookPhone">
+    <select id="bookService">
+      <option value="">Select Product</option>
+      <option>Graphite Pencil Supply</option>
+      <option>Branded HB Pencils</option>
+      <option>Packaged Pencil Sets</option>
+    </select>
+    <textarea placeholder="Tell us the quantity, delivery needs, and organization name..."></textarea>
+    <button class="modal-submit" onclick="submitBooking()">Submit Order Request</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="cartModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeCart()">x</button>
+    <h3>Your Cart</h3>
+    <div id="cartItems" style="color:#bbb; line-height:1.8; margin-bottom:20px;">Your cart is empty.</div>
+    <p style="color:var(--yellow); font-family:'Bebas Neue', sans-serif; font-size:1.5rem; letter-spacing:2px; margin-bottom:18px;">Total: M <span id="cartTotal">0.00</span></p>
+    <button class="modal-submit" onclick="checkoutCart()">Checkout</button>
+  </div>
+</div>
+
+<section class="essay" id="essay">
+  <div class="essay-inner">
+    <p class="essay-tag">Class Test Essay</p>
+    <h2>The Importance of Websites and E-Commerce in International Business, Entrepreneurship, and Human Resource Management</h2>
+    <p class="essay-meta">By PASA Productions | May 2026 | 394 Words</p>
+
+    <p class="indent">Websites and e-commerce are important tools for International Business, Entrepreneurship, and Human Resource Management because they connect organizations to customers, markets, employees, and business partners through digital platforms. As a Limkokwing University student studying within a modern business and technology environment, understanding how websites work is essential because many organizations now depend on online systems to communicate, sell, recruit, and grow. A website is no longer only an online brochure; it is a professional space where a business can present its identity, products, services, values, and contact details to local and international audiences.</p>
+
+    <p class="indent">In International Business, websites support online marketing by allowing companies to advertise products beyond their physical location. A business such as PASA Productions can use its website to show eco-friendly pencils, explain the recycling process, and attract schools, offices, retailers, and partners outside Lesotho. Search engines, social media links, online catalogues, and contact forms make it easier for customers to discover the brand and ask questions at any time. This improves customer communication because clients can send inquiries, request quotations, place orders, or connect through WhatsApp and email without visiting the company physically.</p>
+
+    <p class="indent">Websites also increase brand visibility. A professional website helps a small enterprise look credible and competitive, especially when it includes clear images, product descriptions, social media icons, and working navigation links. For entrepreneurs, this visibility can lead to partnerships, funding opportunities, and customer trust. E-commerce adds even more value because online selling and payment systems allow businesses to receive orders, manage products, and serve customers faster. Digital entrepreneurship depends on these tools because entrepreneurs can start small, reach wider markets, and reduce the cost of traditional advertising.</p>
+
+    <p class="indent">Human Resource Management also benefits from websites and e-commerce systems. Companies can advertise vacancies, receive job applications, communicate with candidates, and provide information about workplace culture online. HR agencies can use websites to offer recruitment services, training bookings, and employee support resources. This makes recruitment faster, more organized, and accessible to people in different locations.</p>
+
+    <p>In conclusion, websites and e-commerce are powerful tools for modern business. They support marketing, communication, visibility, recruitment, online selling, payments, social media integration, and entrepreneurship. For Limkokwing University students, learning these digital skills is important because they prepare future professionals to work confidently in international business, start innovative enterprises, manage people effectively in a digital economy, and contribute practical solutions to local and global business challenges.</p>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>PASA<span>.</span></h3>
+      <p>A Basotho-owned manufacturing company producing eco-friendly pencils from recycled waste paper. Based in Maseru, Lesotho.</p>
+      <div class="social-row">
+        <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://twitter.com" target="_blank" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://wa.me/26659382716" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#reel">Products</a></li>
+        <li><a href="#services">Orders</a></li>
+        <li><a href="#essay">Impact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div class="contact-info">
+        <p>BEDCO Sebaboleng, Maseru, Lesotho</p>
+        <p>+266 59382716</p>
+        <p>Makamohelosekepere09@gmail.com</p>
+        <p><a href="https://www.pasaproduction.co.ls" target="_blank" style="color:#555;">www.pasaproduction.co.ls</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 PASA Productions. All rights reserved. | Maseru, Lesotho.</p>
+  </div>
+</footer>
+
+<script>
+  const cart = [];
+
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  function openBooking(service) {
+    document.getElementById('selectedService').textContent = service;
+    document.getElementById('bookService').value = service;
+    document.getElementById('bookingModal').classList.add('active');
+  }
+
+  function closeBooking() {
+    document.getElementById('bookingModal').classList.remove('active');
+  }
+
+  function submitBooking() {
+    const name = document.getElementById('bookName').value;
+    if (!name) {
+      alert('Please enter your name.');
+      return;
+    }
+    alert(`Thank you, ${name}! Your order request has been submitted. PASA Productions will contact you within 24 hours.`);
+    closeBooking();
+  }
+
+  function addToCart(product, price) {
+    const existing = cart.find(item => item.product === product);
+    if (existing) {
+      existing.quantity += 1;
+    } else {
+      cart.push({ product, price, quantity: 1 });
+    }
+    renderCart();
+    document.getElementById('cartModal').classList.add('active');
+  }
+
+  function renderCart() {
+    const cartItems = document.getElementById('cartItems');
+    const cartTotal = document.getElementById('cartTotal');
+    if (cart.length === 0) {
+      cartItems.textContent = 'Your cart is empty.';
+      cartTotal.textContent = '0.00';
+      return;
+    }
+
+    cartItems.innerHTML = cart.map(item => {
+      const lineTotal = item.price * item.quantity;
+      return `<p>${item.product} x ${item.quantity} - M ${lineTotal.toFixed(2)}</p>`;
+    }).join('');
+    const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+    cartTotal.textContent = total.toFixed(2);
+  }
+
+  function closeCart() {
+    document.getElementById('cartModal').classList.remove('active');
+  }
+
+  function checkoutCart() {
+    if (cart.length === 0) {
+      alert('Your cart is empty.');
+      return;
+    }
+    alert('Thank you! Your checkout request has been received. PASA Productions will confirm payment and delivery details.');
+    cart.length = 0;
+    renderCart();
+    closeCart();
+  }
+
+  document.getElementById('bookingModal').addEventListener('click', function(e) {
+    if (e.target === this) closeBooking();
+  });
+
+  document.getElementById('cartModal').addEventListener('click', function(e) {
+    if (e.target === this) closeCart();
+  });
+</script>
+</body>
+</html>
